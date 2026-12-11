@@ -1,0 +1,31 @@
+{
+  "name": "dsh-skill-creator-hawking300",
+  "version": "1.0.1",
+  "description": "DeepSeek Harness 插件：SKILL-CREATOR-HAWKING300 —— 用问答式向导把一次长推理蒸馏成可复用的 SKILL.md（最多 5 问，全部走 ask_user_question 弹窗），并内建 /zh-grill-me 拷问命令作为最后一道关。",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "skill",
+    "skill-creator",
+    "grill-me"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

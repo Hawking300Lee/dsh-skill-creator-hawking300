@@ -1,0 +1,16 @@
+# Bundle layer patch for dsh-skill-creator-hawking300.
+#
+# This layer is applied automatically when the package is listed in the
+# profile's `dsh.profile.bundles` (which `dsh plugin add` does for us).
+# It inserts exactly one loader entry for the plugin package, the same shape
+# `dsh-notify-me` and `@zilliz/memsearch-dsh` use.
+#
+# `name` must equal the npm package name below; a `link:` install resolves to
+# the same string, so both install paths work.
+#
+# Do NOT add a row with the same id to the profile's own cordis.patch.yml:
+# naming an existing id there REPLACES its config wholesale (it does not
+# re-insert), and on older hosts it only produces an "entry not found" warning.
+- insert:
+    - id: skill-creator-hawking300
+      name: 'dsh-skill-creator-hawking300'
